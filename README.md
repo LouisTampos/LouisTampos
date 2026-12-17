@@ -36,6 +36,7 @@ I believe in continuous learning, hands-on development, and turning ideas into w
   
 **Backend Development**
 - Node.js
+- Express.js
 
 **Databases**
 - PostgreSQL
